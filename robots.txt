@@ -2,3 +2,4 @@ User-agent: *
 Disallow:
 
 Sitemap: https://ivan9430.github.io/sitemap.xml
+Sitemap: https://ivan9430.github.io/sumitec-portal/sitemap.xml
